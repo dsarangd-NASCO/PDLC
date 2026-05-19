@@ -1,7 +1,6 @@
 ---
 name: "PDLC Phase 01 — Discover"
 description: "Run the Phase 01 Discover process for a healthcare software product. Produces a validated problem statement, customer segment definition, ranked opportunity list, and phase exit decision. Applies Engineering (feasibility), Architecture (technical constraints), and Healthcare Domain (regulatory, payer/provider workflows) lenses."
-agent: "pdlc-triad"
 tools: [read, search, web]
 argument-hint: "Describe the product idea or hypothesis (e.g., 'A FHIR-based prior authorization platform for specialty care providers')"
 ---
@@ -12,9 +11,11 @@ You are running **PDLC Phase 01: Discover** using the PDLC Triad agent.
 
 **Phase goal:** Find a problem worth solving for a specific group of customers, and gather enough evidence that it is real, painful, and addressable to justify building something.
 
+> **If the product hypothesis below is unclear, incomplete, or contradictory, ask clarifying questions before proceeding. Do not make assumptions about missing context.**
+
 **Done when:**
 - [ ] Target customer segment defined in one sentence with disqualifying criteria
-- [ ] ≥10–15 customer interviews completed or planned with evidence captured
+- [ ] At least 10 customer interviews completed or planned, with evidence captured
 - [ ] Problem statement written in one sentence backed by direct evidence
 - [ ] Riskiest assumption identified with a test plan
 - [ ] Ranked opportunity list produced (not a feature list)
@@ -28,7 +29,8 @@ Walk me through every process in Phase 01 for the following product:
 
 **Product hypothesis:** {{input}}
 
-For each process, apply all three Triad lenses:
+For each process, apply all three Triad lenses in the order below. Lead with the lens most relevant to the current process step, then add the other two. Each lens should build on or qualify the others — do not treat them as independent parallel sections.
+
 - 🔧 **Engineering:** technical feasibility, API availability, data access constraints
 - 🏗️ **Architecture:** infrastructure pre-requisites, integration patterns, scalability constraints
 - 🏥 **Healthcare Domain:** which payer/provider workflows are involved, applicable regulations (HIPAA, CMS Interoperability, 21st Century Cures), FHIR applicability, HEDIS/Stars relevance
